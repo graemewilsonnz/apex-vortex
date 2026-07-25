@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>APEX VORTEX: Radial Vector Protocol</title>
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app-container">
+    <canvas id="game-canvas"></canvas>
+    <div class="crt-overlay"></div>
+
+    <!-- Overlay UI for Start, GameOver, High Scores, Sector Clear -->
+    <div id="ui-overlay" class="overlay hidden">
+      <div id="overlay-card" class="overlay-card">
+        <h1 id="overlay-title">APEX VORTEX</h1>
+        <p id="overlay-subtitle" class="subtitle">RADIAL VECTOR PROTOCOL</p>
+        <div id="overlay-content"></div>
+        <button id="overlay-btn" class="cyber-btn">START PROTOCOL</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/app/bootstrap.ts"></script>
+</body>
+</html>
